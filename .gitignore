@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Local workspace & personal project manifests (keep local, do not push personal paths)
+workspace.json
+manifests/
+projects/
+
+# Local cache / rendered thumbnails
+.cache/
+*.log
+.DS_Store
+Thumbs.db

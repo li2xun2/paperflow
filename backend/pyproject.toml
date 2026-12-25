@@ -1,0 +1,13 @@
+[project]
+name = "paperflow-backend"
+version = "0.1.0"
+description = "PaperFlow local research workflow & preflight engine (100% permissive MIT/BSD/Apache-2.0 stack)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "pydantic>=2.9.0",
+    "pypdf>=5.1.0",
+    "pypdfium2>=4.30.0",
+    "pillow>=11.0.0",
+]

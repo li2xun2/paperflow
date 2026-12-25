@@ -1,0 +1,15 @@
+{
+  "id": "springer-lncs",
+  "name": "Springer LNCS (llncs 单栏会议)",
+  "documentClass": "llncs",
+  "columns": 1,
+  "pageLimitMin": 10,
+  "pageLimitMax": 14,
+  "abstractMaxChars": 1800,
+  "abstractMaxWords": 200,
+  "reviewMode": "double-blind",
+  "aiDisclosureRequired": true,
+  "templateDownloadUrl": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+  "requiredFiles": ["*.tex", "*.bib"],
+  "notes": "Springer LNCS 系列模板（AIED / EC-TEL / ITS），单栏排版，摘要通常控制在 150–250 词。"
+}

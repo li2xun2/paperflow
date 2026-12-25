@@ -1,0 +1,15 @@
+{
+  "id": "ieee-conference",
+  "name": "IEEE Conference (IEEEtran 双栏会议)",
+  "documentClass": "IEEEtran",
+  "columns": 2,
+  "pageLimitMin": 5,
+  "pageLimitMax": 8,
+  "abstractMaxChars": 2000,
+  "abstractMaxWords": 180,
+  "reviewMode": "single-blind",
+  "aiDisclosureRequired": true,
+  "templateDownloadUrl": "https://www.ieee.org/conferences/publishing/templates.html",
+  "requiredFiles": ["*.tex", "*.bib"],
+  "notes": "IEEE 会议标准双栏模板（如 ICAIE / ICME / FIE），投稿系统通常限制摘要 <= 2000 字符，要求 100% 字体嵌入。"
+}

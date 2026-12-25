@@ -1,0 +1,15 @@
+{
+  "id": "acm-sigconf",
+  "name": "ACM SIGCONF (acmart 双栏顶会)",
+  "documentClass": "acmart",
+  "columns": 2,
+  "pageLimitMin": 8,
+  "pageLimitMax": 12,
+  "abstractMaxChars": 1500,
+  "abstractMaxWords": 150,
+  "reviewMode": "double-blind",
+  "aiDisclosureRequired": true,
+  "templateDownloadUrl": "https://www.acm.org/publications/proceedings-template",
+  "requiredFiles": ["*.tex", "*.bib"],
+  "notes": "ACM 会议模板（CHI / L@S / LAK / CSCW），严格双盲匿名评审，投稿前必须清除作者与机构信息。"
+}

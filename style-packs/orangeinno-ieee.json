@@ -1,0 +1,119 @@
+{
+  "id": "orangeinno-ieee",
+  "name": "橙创顶会精炼风（OrangeInno Editorial Style）",
+  "version": "1.0.0",
+  "description": "中英双轨逐段定稿、去防御性发布会叙事、看图说话、正文不抄表、莫兰迪扁平线描纯矢量配图规范。",
+  "abstractFormula": {
+    "targetWordsMin": 140,
+    "targetWordsMax": 180,
+    "maxCharacters": 2000,
+    "beats": [
+      { "slot": "1. 痛点一步到位 (~30词)", "rule": "合并传统材料与现有平台不足，严禁把“捆绑”说两遍。" },
+      { "slot": "2. 核心破题洞察 (~20词)", "rule": "用一句话给出原创范式命题（如：单个章节仅代表一条特定教学脉络）。" },
+      { "slot": "3. 架构机理去目录化 (~55词)", "rule": "只讲核心解耦机制与约束目标，不把第三章四节目录全塞进摘要。" },
+      { "slot": "4. 原型+量化锚点+价值回应 (~50词)", "rule": "删掉空过门句，直接报原型体量 + 1–2个最硬锚点数字 + 回应开篇需求。" }
+    ]
+  },
+  "sectionPlaybook": [
+    {
+      "id": "intro",
+      "title": "I. Introduction（引言）",
+      "budget": "1 栏 – 1 页（含主图 Fig. 1）",
+      "logic": "时代成因 → 强转折+现有工具两难 → 紧扣主图从左到右“看图说话” → 3 条陈述式贡献",
+      "redlines": ["贡献严禁用 RQ 问号，直接写做了什么", "严禁生造术语与冗余括号", "先定死中文逻辑再严格直译，不加戏"]
+    },
+    {
+      "id": "related",
+      "title": "II. Related Work（相关研究）",
+      "budget": "1 栏（严格 2 段）",
+      "logic": "按两条最相关脉络分 2 段：前半简述前人，段尾统一以“在本文框架下，共同局限是……”收口",
+      "redlines": ["禁止文献流水账", "每篇文献必须经 Zotero / OpenAlex 实查真伪"]
+    },
+    {
+      "id": "theory",
+      "title": "III. Theoretical Framework（理论/方法）",
+      "budget": "1 页（配核心机制图与模式表）",
+      "logic": "严格顺着 Fig. 1 从左到右分 4 节展开：拆分准则 → 存储与图谱 → 重组模式 → 结构约束",
+      "redlines": ["研究范围与人工标注声明前置正面陈述，严禁放章末写 AI 式免责辩解"]
+    },
+    {
+      "id": "system",
+      "title": "IV. Prototype System（原型系统）",
+      "budget": "0.6 – 0.8 页（1 表 + 1 实拍大图）",
+      "logic": "表讲底层数据结构实例 → 图讲零改动多态输出实拍 → 一段话讲清从表到图",
+      "redlines": ["不写工程流水账，只呼应核心机制", "系统界面必须实机截图，严禁 AI 伪造 UI"]
+    },
+    {
+      "id": "experiments",
+      "title": "V. Controlled Experiments（对照实验）",
+      "budget": "1.5 页（2 表 + 2 图）",
+      "logic": "A. 实验设计、记账层级与表头指标 → B. 机制结论 + 反例证成 + 锚点数字 → C. 效度边界单列",
+      "redlines": ["正文只解释表头指标与 1–2 对锚点，严禁把整张表的数字全抄进正文", "重复测量必须明确声明，严禁伪称独立样本"]
+    },
+    {
+      "id": "conclusion",
+      "title": "VI. Discussion & Conclusion（讨论与结论）",
+      "budget": "1 栏",
+      "logic": "3 条超越原型的设计启示与适用边界 → 2 条克制且指向未来工作的局限 → 1 段呼应标题的结论",
+      "redlines": ["不自我拆台、不堆砌防御性局限", "全文所有图注压在 1–2 行极简风格"]
+    }
+  ],
+  "figureDesignSystem": {
+    "preferredEngine": "SVG 1.1 + Inkscape CLI (Pure Vector PDF, 0 raster filters)",
+    "primaryInk": "#2D4259",
+    "palette": [
+      { "name": "Warm Apricot（定义/前提）", "fill": "#FDE8BE", "stroke": "#D9903F" },
+      { "name": "Soft Mint（图表/留白）", "fill": "#CFEFE9", "stroke": "#4C9D92" },
+      { "name": "Sky Blue（规则/逻辑）", "fill": "#C9E2FA", "stroke": "#4B83BE" },
+      { "name": "Soft Lavender（代码/实现）", "fill": "#DFD3F2", "stroke": "#8468B4" },
+      { "name": "Periwinkle（案例/校验）", "fill": "#D2D9F4", "stroke": "#6370B8" }
+    ],
+    "rules": [
+      "统一深石板蓝 #2D4259 圆角墨线（2.2–2.6px），拒绝程序员后台高饱和卡片风",
+      "禁止使用 SVG 2 <feDropShadow> 与栅格模糊滤镜，保证 PDF 100% 纯矢量",
+      "导出后必须逐图视觉自检（无溢出、无遮挡、无术语偏差）"
+    ]
+  },
+  "captionMaxWords": 28,
+  "readabilityRules": {
+    "terminologyWhitelist": [
+      "fine-grained knowledge unit",
+      "knowledge-unit header",
+      "knowledge-unit body",
+      "teaching pathway",
+      "dynamic recombination"
+    ],
+    "bannedBuzzwords": [
+      "delve",
+      "tapestry",
+      "seamless",
+      "seamlessly",
+      "holistic",
+      "leverage",
+      "leveraging",
+      "empower",
+      "empowering",
+      "pivotal",
+      "underscore",
+      "underscores",
+      "paradigm-shifting",
+      "game-changing",
+      "synergy",
+      "foster",
+      "fostering",
+      "myriad",
+      "realm",
+      "intricate",
+      "meticulous",
+      "groundbreaking",
+      "unleash"
+    ],
+    "idealSentenceWordsMin": 18,
+    "idealSentenceWordsMax": 28,
+    "maxSentenceWords": 42,
+    "maxParagraphWords": 200,
+    "maxNumericTokensPer100Words": 6.0,
+    "maxParenthesesPerParagraph": 3,
+    "minFigureWalkthroughWords": 55
+  }
+}
